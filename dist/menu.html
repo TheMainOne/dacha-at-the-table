@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Dacha Homestyle Cafe</title>
+  <link rel="canonical" href="https://dacha-at-the-table.maksymlvov.chatgpt.site/#menu">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell menu-section">
+    <h1>The menu at Dacha</h1>
+    <p><a class="action-link" href="./#menu">Browse the full menu</a></p>
+  </main>
+  <script>
+    const section = location.hash.slice(1).replace(/^menu-/, '');
+    const categories = ['breakfast', 'soups', 'salads', 'dumplings', 'pasta', 'entrees'];
+    const target = categories.includes(section) ? 'menu-' + section : 'menu';
+    location.replace('./#' + target);
+  </script>
+</body>
+</html>
