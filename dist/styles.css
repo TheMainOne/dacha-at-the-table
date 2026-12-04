@@ -127,7 +127,7 @@ h2 { font-size: clamp(3.7rem, 6.1vw, 6.3rem); letter-spacing: -.025em; line-heig
 .light-outline:hover { background: var(--cream); color: var(--forest); }
 .reel-photos { display: grid; grid-template-columns: 1.06fr .94fr; gap: clamp(.8rem,1.8vw,1.8rem); align-items: start; padding-inline: clamp(0rem,2vw,2rem); max-width: 43rem; }
 .reel-photos figure { min-width: 0; }
-.reel-photos figure a { display: block; border: 1px solid #b4a081; padding: 5px; }
+.reel-photos .photo-frame { display: block; border: 1px solid #b4a081; padding: 5px; }
 .reel-photos img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; object-position: 50% 64%; }
 .reel-photos .table-frame { margin-top: clamp(2.25rem,5.1vw,5.5rem); }
 .reel-photos .table-frame img { object-position: 50% 75%; }
